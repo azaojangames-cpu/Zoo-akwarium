@@ -1,0 +1,14 @@
+{
+  "routes": [
+    { "path": "/", "title": "Strona główna" },
+    { "path": "/poradnik/poczatkujacy", "title": "Poradnik dla początkujących" },
+    { "path": "/poradnik/zawansowani", "title": "Poradniki dla zaawansowanych" },
+    { "path": "/ryby", "title": "Katalog ryb" },
+    { "path": "/rosliny", "title": "Katalog roślin" },
+    { "path": "/zbiorniki", "title": "Rodzaje zbiorników" },
+    { "path": "/sprzet", "title": "Sprzęt akwarystyczny" },
+    { "path": "/pielegnacja", "title": "Harmonogram pielęgnacji" },
+    { "path": "/kalkulator", "title": "Kalkulator zbiornika" },
+    { "path": "/kontakt", "title": "Kontakt i newsletter" }
+  ]
+}
